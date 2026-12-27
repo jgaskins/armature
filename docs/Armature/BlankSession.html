@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="Crystal Docs 1.10.1">
-<meta name="crystal_docs.project_version" content="0.5.0">
+<meta name="generator" content="Crystal Docs 1.18.2">
+<meta name="crystal_docs.project_version" content="0.5.1">
 <meta name="crystal_docs.project_name" content="armature">
 
 
@@ -14,7 +14,7 @@
 <script type="text/javascript" src="../js/doc.js"></script>
 
   <meta name="repository-name" content="armature">
-  <title>Armature::BlankSession - armature 0.5.0</title>
+  <title>Armature::BlankSession - armature 0.5.1</title>
   <script type="text/javascript">
     CrystalDocs.base_path = "../";
   </script>
@@ -45,7 +45,7 @@
       </h1>
 
       <span class="project-version">
-        0.5.0
+        0.5.1
       </span>
     </div>
   </div>
@@ -298,7 +298,7 @@
   </h2>
   
     
-      <a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/session.cr#L25" target="_blank">
+      <a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/session.cr#L37" target="_blank">
         session.cr
       </a>
     
@@ -310,23 +310,6 @@
 
 
   
-  <h2>
-    <a id="constructors" class="anchor" href="#constructors">
-  <svg class="octicon-link" aria-hidden="true">
-    <use href="#octicon-link"/>
-  </svg>
-</a>
-    Constructors
-  </h2>
-  <ul class="list-summary">
-    
-      <li class="entry-summary">
-        <a href="#new%28store%2Ccookies%29-class-method" class="signature"><strong>.new</strong>(store, cookies)</a>
-        
-      </li>
-    
-  </ul>
-
 
   
 
@@ -384,9 +367,24 @@
     []=</a>, 
     
   
+    <a href="../Armature/Session.html#cookies%3AHTTP%3A%3ACookies-instance-method" class="tooltip">
+      <span>cookies : HTTP::Cookies</span>
+    cookies</a>, 
+    
+  
     <a href="../Armature/Session.html#delete%28key%3AString%29-instance-method" class="tooltip">
       <span>delete(key : String)</span>
-    delete</a>
+    delete</a>, 
+    
+  
+    <a href="../Armature/Session.html#id%3AString-instance-method" class="tooltip">
+      <span>id : String</span>
+    id</a>, 
+    
+  
+    <a href="../Armature/Session.html#store%3AStore-instance-method" class="tooltip">
+      <span>store : Store</span>
+    store</a>
     
   
 
@@ -396,8 +394,8 @@
   <h3>Constructor methods inherited from class <code><a href="../Armature/Session.html">Armature::Session</a></code></h3>
   
   
-    <a href="../Armature/Session.html#new%28store%3AStore%2Ccookies%3AHTTP%3A%3ACookies%29-class-method" class="tooltip">
-      <span>new(store : Store, cookies : HTTP::Cookies)</span>
+    <a href="../Armature/Session.html#new%28store%3AArmature%3A%3ASession%3A%3AStore%2Cid%3AString%2Ccookies%3AHTTP%3A%3ACookies%29-class-method" class="tooltip">
+      <span>new(store : Armature::Session::Store, id : String, cookies : HTTP::Cookies)<br/>new(store : Store, cookies : HTTP::Cookies)</span>
     new</a>
     
   
@@ -439,32 +437,6 @@
   </div>
 
   
-  <h2>
-    <a id="constructor-detail" class="anchor" href="#constructor-detail">
-  <svg class="octicon-link" aria-hidden="true">
-    <use href="#octicon-link"/>
-  </svg>
-</a>
-    Constructor Detail
-  </h2>
-  
-    <div class="entry-detail" id="new(store,cookies)-class-method">
-      <div class="signature">
-        
-        def self.<strong>new</strong>(store, cookies)
-
-        <a class="method-permalink" href="#new%28store%2Ccookies%29-class-method">#</a>
-      </div>
-      
-      <br/>
-      <div>
-        
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/session.cr#L26" target="_blank">View source</a>]
-        
-      </div>
-    </div>
-  
-
 
   
 
@@ -491,7 +463,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/session.cr#L29" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/session.cr#L38" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -507,7 +479,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/session.cr#L32" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/session.cr#L41" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -523,7 +495,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/session.cr#L35" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/session.cr#L44" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -539,7 +511,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/session.cr#L38" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/session.cr#L47" target="_blank">View source</a>]
         
       </div>
     </div>

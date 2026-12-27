@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="Crystal Docs 1.10.1">
-<meta name="crystal_docs.project_version" content="0.5.0">
+<meta name="generator" content="Crystal Docs 1.18.2">
+<meta name="crystal_docs.project_version" content="0.5.1">
 <meta name="crystal_docs.project_name" content="armature">
 
 
@@ -14,7 +14,7 @@
 <script type="text/javascript" src="../../../js/doc.js"></script>
 
   <meta name="repository-name" content="armature">
-  <title>Armature::Session::RedisStore::Session - armature 0.5.0</title>
+  <title>Armature::Session::RedisStore::Session - armature 0.5.1</title>
   <script type="text/javascript">
     CrystalDocs.base_path = "../../../";
   </script>
@@ -45,7 +45,7 @@
       </h1>
 
       <span class="project-version">
-        0.5.0
+        0.5.1
       </span>
     </div>
   </div>
@@ -298,7 +298,7 @@
   </h2>
   
     
-      <a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/redis_session.cr#L62" target="_blank">
+      <a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/redis_session.cr#L62" target="_blank">
         redis_session.cr
       </a>
     
@@ -402,9 +402,24 @@
     []=</a>, 
     
   
+    <a href="../../../Armature/Session.html#cookies%3AHTTP%3A%3ACookies-instance-method" class="tooltip">
+      <span>cookies : HTTP::Cookies</span>
+    cookies</a>, 
+    
+  
     <a href="../../../Armature/Session.html#delete%28key%3AString%29-instance-method" class="tooltip">
       <span>delete(key : String)</span>
-    delete</a>
+    delete</a>, 
+    
+  
+    <a href="../../../Armature/Session.html#id%3AString-instance-method" class="tooltip">
+      <span>id : String</span>
+    id</a>, 
+    
+  
+    <a href="../../../Armature/Session.html#store%3AStore-instance-method" class="tooltip">
+      <span>store : Store</span>
+    store</a>
     
   
 
@@ -414,8 +429,8 @@
   <h3>Constructor methods inherited from class <code><a href="../../../Armature/Session.html">Armature::Session</a></code></h3>
   
   
-    <a href="../../../Armature/Session.html#new%28store%3AStore%2Ccookies%3AHTTP%3A%3ACookies%29-class-method" class="tooltip">
-      <span>new(store : Store, cookies : HTTP::Cookies)</span>
+    <a href="../../../Armature/Session.html#new%28store%3AArmature%3A%3ASession%3A%3AStore%2Cid%3AString%2Ccookies%3AHTTP%3A%3ACookies%29-class-method" class="tooltip">
+      <span>new(store : Armature::Session::Store, id : String, cookies : HTTP::Cookies)<br/>new(store : Store, cookies : HTTP::Cookies)</span>
     new</a>
     
   
@@ -483,7 +498,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/redis_session.cr#L74" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/redis_session.cr#L74" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -499,7 +514,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/redis_session.cr#L86" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/redis_session.cr#L86" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -515,7 +530,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/redis_session.cr#L82" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/redis_session.cr#L82" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -531,7 +546,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/redis_session.cr#L90" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/redis_session.cr#L90" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -547,7 +562,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/redis_session.cr#L94" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/redis_session.cr#L94" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -563,7 +578,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/redis_session.cr#L98" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/redis_session.cr#L98" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -579,7 +594,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/redis_session.cr#L78" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/redis_session.cr#L78" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -595,7 +610,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/redis_session.cr#L103" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/redis_session.cr#L103" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -611,7 +626,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/redis_session.cr#L110" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/redis_session.cr#L110" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -627,7 +642,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/redis_session.cr#L63" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/redis_session.cr#L63" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -643,7 +658,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/armature/blob/v0.5.0/src/redis_session.cr#L114" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/armature/blob/v0.5.1/src/redis_session.cr#L114" target="_blank">View source</a>]
         
       </div>
     </div>
