@@ -450,6 +450,8 @@ private def make_context(method = "GET", path = "/", request_body = nil, request
       headers: request_headers,
     ),
     response: HTTP::Server::Response.new(response_io),
+    remote_address: nil,
+    local_address: nil,
   )
 
   context

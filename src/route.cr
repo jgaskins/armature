@@ -332,7 +332,7 @@ class HTTP::Server
     end
 
     # :nodoc:
-    def initialize(@request : Request, @response : Response)
+    def initialize(@request : Request, @response : Response, *, @remote_address : Socket::Address? = nil, @local_address : Socket::Address? = nil)
       @original_request_path = request.path
     end
 
