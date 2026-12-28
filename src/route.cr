@@ -331,10 +331,17 @@ class HTTP::Server
       Armature::Route::Request.new(self)
     end
 
-    # :nodoc:
-    def initialize(@request : Request, @response : Response, *, @remote_address : Socket::Address? = nil, @local_address : Socket::Address? = nil)
-      @original_request_path = request.path
-    end
+    {% if compare_versions(Crystal::VERSION, "1.22.0-dev") >= 0 %}
+      # :nodoc:
+      def initialize(@request : Request, @response : Response, *, @remote_address : Socket::Address? = nil, @local_address : Socket::Address? = nil)
+        @original_request_path = request.path
+      end
+    {% else %}
+      # :nodoc:
+      def initialize(@request : Request, @response : Response)
+        @original_request_path = request.path
+      end
+    {% end %}
 
     def handled!
       @handled = true

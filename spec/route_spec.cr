@@ -1,5 +1,6 @@
 require "./spec_helper"
 require "uuid"
+require "http/server/request_processor"
 
 require "../src/route"
 require "../src/session"
@@ -107,6 +108,20 @@ describe Armature::Route do
         end
       end
     end.call make_context(path: "/outer/inner/endpoint")
+  end
+
+  it "tracks the original request path when the context is created by the server" do
+    original_path = nil
+    route = RouteTest.new do |r|
+      r.on "outer" do
+        r.get "endpoint" { original_path = r.original_path }
+      end
+    end
+    processor = HTTP::Server::RequestProcessor.new { |context| route.call context }
+
+    processor.process IO::Memory.new("GET /outer/endpoint HTTP/1.1\r\nHost: example.com\r\nConnection: close\r\n\r\n"), IO::Memory.new
+
+    original_path.should eq "/outer/endpoint"
   end
 
   it "matches requests to routes with multiple args" do
@@ -450,8 +465,6 @@ private def make_context(method = "GET", path = "/", request_body = nil, request
       headers: request_headers,
     ),
     response: HTTP::Server::Response.new(response_io),
-    remote_address: nil,
-    local_address: nil,
   )
 
   context

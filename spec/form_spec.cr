@@ -78,6 +78,20 @@ describe Armature::Form do
     end
   end
 
+  # Checks the raw output because some HTML parsers silently repair bad markup
+  it "omits nil attributes and preserves empty ones" do
+    response, session = make_response_and_session
+
+    html = FormTestRoute.new(action: "").call response, session
+
+    if form = html.xpath_node("//form")
+      form["method"]?.should eq nil
+      form["action"].should eq ""
+    else
+      raise "Missing form"
+    end
+  end
+
   it "adds an authenticity token to the form" do
     response, session = make_response_and_session
 

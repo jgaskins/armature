@@ -5,19 +5,16 @@ module Armature
     def initialize(@response : IO, @session : Armature::Session)
     end
 
-    def call(**kwargs : String?)
+    def call(**kwargs : String?, &)
       @response << "<form"
       kwargs.each do |key, value|
-        if value = value.presence
-          @response << ' '
-          HTML.escape key.to_s, @response
-          @response << '='
-          @response << '"'
-          HTML.escape value, @response
-          @response << '"'
-        else
-          @response << %{""}
-        end
+        next unless value
+
+        @response << ' '
+        HTML.escape key.to_s, @response
+        @response << %{="}
+        HTML.escape value, @response
+        @response << '"'
       end
       @response << '>'
       yield
